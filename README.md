@@ -1,31 +1,26 @@
-<div align="center">
+![Rewise Air and its iPhone app](images/hero.png)
 
 # Rewise
 
-**A small puck that makes the air conditioner you already own smart.**
+**A small device that makes the air conditioner you already own smart.** Most ACs only have a remote. Rewise Air learns or recognises that remote and puts the AC on your phone, with no wiring and no electrician.
 
-[Website](https://rewisehome.com) · [iPhone app](https://apps.apple.com/mt/app/rewise-smart-ac-control/id6816710912) · [Home Assistant integration](https://github.com/lucaregianini/rewise-home-assistant)
-
-![Rewise Air A3 in grey and black](images/hero.png)
-
-</div>
+**[Website](https://rewisehome.com)** · **[iPhone app](https://apps.apple.com/mt/app/rewise-smart-ac-control/id6816710912)** · **[Home Assistant integration](https://github.com/lucaregianini/rewise-home-assistant)**
 
 > [!NOTE]
-> **This is a showcase, not the source code.** Rewise is a real product, so its code, hardware files and business details are private. The pictures and product facts here are already public on [rewisehome.com](https://rewisehome.com).
-
-Most air conditioners only have an infrared remote. Rewise Air sits in the room, learns or recognises that remote, and puts the AC on your phone. There's no new AC, no wiring and no electrician.
+> **This page shows the product, not its code.** Rewise is a real product, so its code, hardware files and business details are private. The pictures are from [rewisehome.com](https://rewisehome.com).
 
 ## The app
 
-<p align="center"><img src="images/app.gif" width="300" alt="Short tour of the Rewise app"></p>
+<table>
+<tr>
+<td align="center"><img src="images/app-air.png" width="200" alt="AC control"><br><br><b>Control</b><br>From anywhere</td>
+<td align="center"><img src="images/app-automations.png" width="200" alt="Automations"><br><br><b>Automations</b><br>Based on time or the room</td>
+<td align="center"><img src="images/app-energy.png" width="200" alt="Energy"><br><br><b>Energy</b><br>Estimated running cost</td>
+<td align="center"><img src="images/app-tv.png" width="200" alt="TV remote"><br><br><b>TV</b><br>Other remotes too</td>
+</tr>
+</table>
 
-![AC control, automations, energy and TV remote](images/app.png)
-
-- Control the AC from anywhere
-- Schedules and automations based on real room temperature and humidity
-- Energy and cost estimates
-- Siri, Alexa and Home Assistant
-- Press the original remote and the app still stays in sync
+<p align="center"><img src="images/app.gif" width="280" alt="Short tour of the Rewise app"></p>
 
 ## The device
 
@@ -40,7 +35,7 @@ Most air conditioners only have an infrared remote. Rewise Air sits in the room,
 
 | Area | Work |
 |---|---|
-| Hardware | Circuit board in KiCad, 3D-printed enclosure, prototypes tested in real homes |
+| Hardware | Circuit board in KiCad, 3D-printed enclosure, prototypes tested on real air conditioners |
 | Firmware | ESP32 firmware for infrared sending and learning, sensing, setup and signed updates |
 | iPhone | SwiftUI app, live on the App Store |
 | Android | Kotlin and Jetpack Compose app |
